@@ -6,14 +6,7 @@ autonomous agent orchestration. planner-worker-judge pattern.
 
 ## build and run
 
-```bash
-make build              # uv sync
-make install            # uv tool install + skill
-make test               # pytest
-make lint               # pre-commit run -a
-make right              # pyright only
-make clean              # rm cache + state
-```
+make targets: `README.md` § install and § build.
 
 ```bash
 ship <file>             # ship from file
@@ -71,12 +64,8 @@ config precedence: CLI args > env vars > .env file > defaults.
 - `-n` is the canonical workers flag; `-w` is a hidden alias kept for backwards compat
 - validation cache (.ship/validated) skips the LLM call entirely if spec SHA256 matches
 - rejection gaps printed to stdout at verbosity >= 1; full rejection text at >= 2
-- planner runs once at startup, not continuously
 - queue not persisted, rebuilt from pending tasks on resume
 - claude CLI called with `--permission-mode bypassPermissions` always
-- refiner uses codex CLI (cheaper/faster), replanner uses claude CLI (deeper)
-- refiner only runs when -x flag is set (use_codex: bool in config)
-- workers told actual timeout from config
 - failed tasks auto-retry up to 10 times (timeout is just cleanup)
 - planner produces feature-level work packages (not micro-tasks); told "2 day tasks"
 - planner can set execution mode (parallel/sequential) and pin tasks to workers
