@@ -360,4 +360,4 @@ compared to cursor, this implementation adds:
 - git diff summary in LOG.md per task
 - slug-based state dirs for multi-spec coexistence
 
-see CLAUDE.md for commit conventions and development patterns.
+see AGENTS.md for commit conventions and development patterns.

@@ -15,7 +15,7 @@ make test
 
 1. fork the repository
 2. create feature branch: `git checkout -b feature-name`
-3. make changes (follow patterns in CLAUDE.md)
+3. make changes (follow patterns in AGENTS.md)
 4. run tests: `make test`
 5. run type checking: `make right`
 6. commit with clear message: `git commit -m "add feature X"`
@@ -23,7 +23,7 @@ make test
 
 ## code style
 
-follow patterns in CLAUDE.md:
+follow patterns in AGENTS.md:
 
 - explicit enum states (use `is` not `==`)
 - async locks for all state mutations
@@ -49,7 +49,7 @@ follow patterns in CLAUDE.md:
 
 update relevant docs:
 - README.md for user-facing changes
-- CLAUDE.md for development patterns
+- AGENTS.md for development patterns
 - ARCHITECTURE.md for design changes
 - SPEC.md for requirements changes
 
